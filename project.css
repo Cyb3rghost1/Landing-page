@@ -1,0 +1,50 @@
+
+
+
+
+
+body{    
+    text-align: center;
+    display: grid;
+    place-items: center;
+    margin: 0;
+    background-image: url(header.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+h1{
+    flex-wrap: wrap;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 34m;
+    width: 100 px;
+    height: 100 px;
+    text-transform: uppercase;
+    color: bisque;
+    margin-top: 200px;
+}
+
+hr {
+    border-color: darkorchid;
+    
+}
+
+button{
+    flex-wrap: wrap;
+    align-content: center;
+    background-color: orange;
+    text-align: end;
+    cursor: pointer;
+    border-radius: 20px;
+    margin-top: 140px;
+}
+
+button:hover {
+    background-color: black;
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+    color: bisque;
+}
